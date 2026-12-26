@@ -63,7 +63,7 @@ export default function DeveloperCard() {
           },
         }}
       >
-        {/* Profile Image */}
+        
         <Box
           sx={{
             position: "relative",
@@ -80,7 +80,7 @@ export default function DeveloperCard() {
               flexShrink: 0,
             }}
           >
-            {/* Decorative circle */}
+      
             <Box
               sx={{
                 position: "absolute",
@@ -115,7 +115,7 @@ export default function DeveloperCard() {
               }}
             >
               <Image
-                src="/me.png"
+                src="/prof.png"
                 alt="Niloufar - Front-End Developer"
                 fill
                 sizes="(max-width: 600px) 210px, 250px"
@@ -123,7 +123,7 @@ export default function DeveloperCard() {
               />
             </Box>
 
-            {/* Decorative leaf */}
+            
             <Box
               sx={{
                 position: "absolute",
@@ -139,7 +139,6 @@ export default function DeveloperCard() {
           </Box>
         </Box>
 
-        {/* Developer Information */}
         <Box sx={{ position: "relative", zIndex: 1 }}>
           <Typography
             sx={{
@@ -199,7 +198,6 @@ export default function DeveloperCard() {
           </Typography>
         </Box>
 
-        {/* Social Links */}
         <Box
           sx={{
             position: "relative",

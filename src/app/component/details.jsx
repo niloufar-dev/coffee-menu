@@ -41,7 +41,6 @@ export default function ProductDetail({
       }}
     >
       <Container maxWidth="lg">
-      
         <Stack
           direction="row"
           spacing={1}
@@ -64,9 +63,7 @@ export default function ProductDetail({
             Home
           </Typography>
 
-          <Typography sx={{ color: "#B7A99C", fontSize: 13 }}>
-            /
-          </Typography>
+          <Typography sx={{ color: "#B7A99C", fontSize: 13 }}>/</Typography>
 
           <Typography
             component={Link}
@@ -82,9 +79,7 @@ export default function ProductDetail({
             Menu
           </Typography>
 
-          <Typography sx={{ color: "#B7A99C", fontSize: 13 }}>
-            /
-          </Typography>
+          <Typography sx={{ color: "#B7A99C", fontSize: 13 }}>/</Typography>
 
           <Typography sx={{ fontSize: 13, fontWeight: 600 }}>
             {menuname}
@@ -92,7 +87,6 @@ export default function ProductDetail({
         </Stack>
 
         <Grid container spacing={{ xs: 3, md: 6 }}>
-          
           <Grid size={{ xs: 12, md: 6 }} sx={{ display: "flex" }}>
             <Box
               sx={{
@@ -103,8 +97,7 @@ export default function ProductDetail({
                 borderRadius: 5,
                 overflow: "hidden",
                 bgcolor: "#E8DED1",
-                boxShadow:
-                  "0 24px 60px -20px rgba(85, 58, 43, 0.35)",
+                boxShadow: "0 24px 60px -20px rgba(85, 58, 43, 0.35)",
 
                 animation: "imageReveal 1.1s ease-out both",
 
@@ -131,7 +124,6 @@ export default function ProductDetail({
             </Box>
           </Grid>
 
-          
           <Grid size={{ xs: 12, md: 6 }} sx={{ display: "flex" }}>
             <Stack
               spacing={{ xs: 2.5, md: 2 }}
@@ -154,7 +146,6 @@ export default function ProductDetail({
                 },
               }}
             >
-            
               <Box>
                 <Stack spacing={1}>
                   <Stack direction="row" spacing={1.5}>
@@ -205,7 +196,6 @@ export default function ProductDetail({
                 </Stack>
               </Box>
 
-              
               <Box>
                 <Stack direction="row" spacing={1.25}>
                   <Rating
@@ -228,7 +218,6 @@ export default function ProductDetail({
                 </Stack>
               </Box>
 
-            
               <Box>
                 <Typography
                   sx={{
@@ -242,13 +231,8 @@ export default function ProductDetail({
                 </Typography>
               </Box>
 
-              
               <Box>
-                <Stack
-                  direction="row"
-                  spacing={1}
-                  useFlexGap
-                >
+                <Stack direction="row" spacing={1} useFlexGap>
                   <Chip
                     label={temperature}
                     sx={{
@@ -284,7 +268,6 @@ export default function ProductDetail({
                 </Stack>
               </Box>
 
-          
               <Box>
                 <Box>
                   <Typography
@@ -300,11 +283,7 @@ export default function ProductDetail({
                     Ingredients
                   </Typography>
 
-                  <Stack
-                    direction="row"
-                    spacing={1}
-                    useFlexGap
-                  >
+                  <Stack direction="row" spacing={1} useFlexGap>
                     {ingredients.map((ingredient) => (
                       <Chip
                         key={ingredient}
@@ -322,7 +301,6 @@ export default function ProductDetail({
                 </Box>
               </Box>
 
-              
               <Paper
                 elevation={0}
                 sx={{
@@ -330,8 +308,7 @@ export default function ProductDetail({
                   bgcolor: "#FFFDF9",
                   border: "1px solid #E6DACC",
                   borderRadius: 4,
-                  boxShadow:
-                    "0 12px 32px -18px rgba(85, 58, 43, 0.25)",
+                  boxShadow: "0 12px 32px -18px rgba(85, 58, 43, 0.25)",
 
                   animation: "purchaseReveal 0.7s ease-out both",
                   animationDelay: "0.4s",
@@ -376,10 +353,7 @@ export default function ProductDetail({
                     </Box>
                   </Stack>
 
-                  <Stack
-                    direction={{ xs: "column", sm: "row" }}
-                    spacing={1.5}
-                  >
+                  <Stack direction={{ xs: "column", sm: "row" }} spacing={1.5}>
                     <Button
                       variant="contained"
                       fullWidth
@@ -397,8 +371,7 @@ export default function ProductDetail({
                         "&:hover": {
                           bgcolor: "#402A20",
                           transform: "translateY(-1px)",
-                          boxShadow:
-                            "0 10px 20px -10px rgba(64, 42, 32, 0.6)",
+                          boxShadow: "0 10px 20px -10px rgba(64, 42, 32, 0.6)",
                         },
                       }}
                     >
@@ -445,7 +418,6 @@ export default function ProductDetail({
           </Grid>
         </Grid>
 
-        
         <Paper
           elevation={0}
           sx={{
@@ -519,10 +491,7 @@ export default function ProductDetail({
               { label: "INTENSITY", value: intensity },
               { label: "PREPARATION", value: preparationTime },
             ].map((item, index) => (
-              <Grid
-                key={item.label}
-                size={{ xs: 6, md: 3 }}
-              >
+              <Grid key={item.label} size={{ xs: 6, md: 3 }}>
                 <Box
                   sx={{
                     p: 2.5,
@@ -562,9 +531,7 @@ export default function ProductDetail({
                     {item.label}
                   </Typography>
 
-                  <Typography fontWeight={600}>
-                    {item.value}
-                  </Typography>
+                  <Typography fontWeight={600}>{item.value}</Typography>
                 </Box>
               </Grid>
             ))}
